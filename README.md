@@ -1,17 +1,12 @@
 <div align="center">
   <h1>Hi 👋, I'm Aman Kumar Gupta</h1>
+  <h2>This is a dummy account and not an actual one of mine</h2>
 
   <br/>
 </div>
 
 ---
 
-### About Me
-
-- I am currently in my 3rd year pursuing my BTech in Information Technology at Delhi Technological University (DTU).
-- As a PERN stack developer, I love building scalable applications. I recently engineered a cross-platform desktop productivity application.
-- Currently, I am developing **AlumioDTU**, a student-alumni interaction platform.
-- I have completed certifications in Supervised Machine Learning, Advanced Learning Algorithms, and Learn RAG.
 
 ### AlumioDTU
 <a href="https://www.alumiodtu.tech/" target="blank">Website Link</a>
