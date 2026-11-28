@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi 👋, I'm Aman Kumar Gupta</h1>
+  <h1>Hi 👋</h1>
   <h2>This is a dummy account and not an actual one of mine</h2>
 
   <br/>
